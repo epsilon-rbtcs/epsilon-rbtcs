@@ -136,7 +136,7 @@ Developed and maintained high-traffic web applications, focusing on the seamless
 </div>
 
 ---
-<!-- 
+
 ### ◈ GitHub Trophies
 
 <div align="center">
@@ -146,7 +146,6 @@ Developed and maintained high-traffic web applications, focusing on the seamless
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=epsilon-rbtcs&theme=matrix&no-bg=true&no-frame=true&row=1&column=4&title=Repositories,Issues,Organizations,Stars">
 </div>
--->
 
 ### ◈ Contribution Activity
 
