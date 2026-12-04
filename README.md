@@ -136,7 +136,7 @@ Developed and maintained high-traffic web applications, focusing on the seamless
 </div>
 
 ---
-
+<!-- 
 ### ◈ GitHub Trophies
 
 <div align="center">
@@ -152,7 +152,7 @@ Developed and maintained high-traffic web applications, focusing on the seamless
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=epsilon-rbtcs&amp;bg_color=0A0012&amp;color=B388FF&amp;line=6C1A72&amp;point=FFFFFF&amp;hide_border=true&amp;title_color=FFFFFF&amp;v=1" width="100%" alt="Activity Graph"/>
 </div>
-
+-->
 ---
 
 ### ◈ Contribution Snake
