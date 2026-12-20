@@ -120,7 +120,7 @@ Developed and maintained high-traffic web applications, focusing on the seamless
 <div align="center">
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-11001C?style=for-the-badge&logo=leetcode&logoColor=B388FF)](https://leetcode.com/u/epsilon_rbtcs)
-[![GeeksforGeeks](https://img.shields.io/badge/CodeForces-11001C?style=for-the-badge&logo=codeforces&logoColor=B388FF)](https://codeforces.com/profile/epsilon-rbtcs)
+[![Codeforces](https://img.shields.io/badge/CodeForces-11001C?style=for-the-badge&logo=codeforces&logoColor=B388FF)](https://codeforces.com/profile/epsilon-rbtcs)
 [![CodeChef](https://img.shields.io/badge/CodeChef-11001C?style=for-the-badge&logo=codechef&logoColor=B388FF)](https://www.codechef.com/users/epsilon_rbtcs)
 
 </div>
