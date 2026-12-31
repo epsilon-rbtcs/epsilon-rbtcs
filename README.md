@@ -131,7 +131,7 @@ Developed and maintained high-traffic web applications, focusing on the seamless
 
 <div align="center">
 
-[![GitHub Streak](https://github-streak-stats.vercel.app?user=epsilon-rbtcs&theme=highcontrast)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=epsilon-rbtcs)](https://git.io/streak-stats)
 
 </div>
 
